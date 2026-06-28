@@ -160,20 +160,47 @@ function setActive(f) {
   active = f;
   fields.forEach((x) => x.wrap.classList.toggle("active", x === f && !x.solved));
   fields.forEach((x) => x.render());
+  // Point the hidden input at this field so the mobile keyboard pops up (when the
+  // call happens inside a tap) with the right layout. No-op on desktop.
+  if (f && !f.solved) {
+    ghost.inputMode = f.key === "year" ? "numeric" : "text";
+    ghost.value = "";
+    ghost.focus({ preventScroll: true });
+  }
 }
 
 // ---- keyboard (only while a detail view is open) ----
 const TYPEABLE = /^[א-תa-zA-Z0-9]$/; // Hebrew + Latin letters + digits
+const ghost = $("ghost");
+
+// Feed a single typed character into the active field, honoring the year/name split.
+function feedChar(ch) {
+  if (!active || active.solved || !active.enabled || !TYPEABLE.test(ch)) return;
+  const isYear = active.key === "year";
+  if (isYear === /[0-9]/.test(ch)) active.type(ch); // year → digits, names → letters
+}
+
+// Physical keyboard (desktop). When the hidden input is focused, its own input
+// events handle typing instead — so skip here to avoid entering each char twice.
 document.addEventListener("keydown", (e) => {
   if (!activeAlbum) return;
   if (e.key === "Escape") { e.preventDefault(); closeDetail(); return; }
+  if (document.activeElement === ghost) return; // handled by the ghost-input listeners
   if (!active || active.solved) return;
   if (e.key === "Backspace") { e.preventDefault(); active.backspace(); return; }
-  if (e.key.length === 1 && TYPEABLE.test(e.key)) {
-    const isYear = active.key === "year";
-    const isDigit = /[0-9]/.test(e.key);
-    // year takes digits only; name fields take letters only (Hebrew or English)
-    if (isYear === isDigit) { e.preventDefault(); active.type(e.key); }
+  if (e.key.length === 1) feedChar(e.key);
+});
+
+// Soft keyboard (mobile) + physical keys while the hidden input is focused.
+// We keep the input empty and mirror everything into the active field's cells.
+ghost.addEventListener("input", () => {
+  for (const ch of ghost.value) feedChar(ch);
+  ghost.value = "";
+});
+ghost.addEventListener("beforeinput", (e) => {
+  // Backspace fires here even though the input is empty (no "input" event then).
+  if (e.inputType && e.inputType.startsWith("deleteContent") && active && !active.solved) {
+    active.backspace();
   }
 });
 
@@ -288,6 +315,7 @@ function closeDetail() {
   updateScore();
   const album = activeAlbum;
   activeAlbum = null; active = null;
+  ghost.blur(); // dismiss the mobile keyboard
   const audioEl = $("audio-el"); audioEl.pause(); audioEl.removeAttribute("src");
   const tile = document.querySelector(`.tile[data-id="${album.id}"]`);
   const tileImg = tile?.querySelector("img");

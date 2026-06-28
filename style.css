@@ -241,3 +241,23 @@ body {
 /* backdrop / gallery just cross-fade quickly */
 ::view-transition-group(root) { animation-duration: .35s; }
 @media (prefers-reduced-motion: reduce) { ::view-transition-group(*) { animation-duration: .01s; } }
+
+/* Hidden input that exists only to summon the mobile soft keyboard. Must stay
+   focusable (no display:none / visibility:hidden) and 16px to avoid iOS zoom. */
+.ghost-input {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  font-size: 16px;
+  opacity: 0;
+  background: transparent;
+  color: transparent;
+  caret-color: transparent;
+  z-index: -1;
+}
