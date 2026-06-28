@@ -1,0 +1,1130 @@
+[
+  {
+    "id": "kaveret-sipurey-pugy",
+    "artist": "כוורת",
+    "album": "סיפורי פוגי",
+    "year": 1973,
+    "image": "images/processed/kaveret-sipurey-pugy.png",
+    "deezerId": "108231462"
+  },
+  {
+    "id": "shalom-hanoch-mehakim-lemashiach",
+    "artist": "שלום חנוך",
+    "album": "מחכים למשיח",
+    "year": 1985,
+    "image": "images/processed/shalom-hanoch-mehakim-lemashiach.png",
+    "deezerId": "235836852"
+  },
+  {
+    "id": "shalom-hanoch-adam-betoch-atzmo",
+    "artist": "שלום חנוך",
+    "album": "אדם בתוך עצמו",
+    "year": 1988,
+    "image": "images/processed/shalom-hanoch-adam-betoch-atzmo.png",
+    "deezerId": "236141562"
+  },
+  {
+    "id": "rita-yemey-hatom",
+    "artist": "ריטה",
+    "album": "ימי התום",
+    "year": 1988,
+    "image": "images/processed/rita-yemey-hatom.png",
+    "deezerId": "98284592"
+  },
+  {
+    "id": "rita-ahava-gdola",
+    "artist": "ריטה",
+    "album": "אהבה גדולה",
+    "year": 1994,
+    "image": "images/processed/rita-ahava-gdola.png",
+    "deezerId": "98514922"
+  },
+  {
+    "id": "ehud-banai-vehaplitim",
+    "artist": "אהוד בנאי והפליטים",
+    "album": "אהוד בנאי והפליטים",
+    "year": 1987,
+    "image": "images/processed/ehud-banai-vehaplitim.png",
+    "deezerId": null
+  },
+  {
+    "id": "ehud-banai-karov",
+    "artist": "אהוד בנאי",
+    "album": "קרוב",
+    "year": 1989,
+    "image": "images/processed/ehud-banai-karov.png",
+    "deezerId": "235839592"
+  },
+  {
+    "id": "mashina-mashina",
+    "artist": "משינה",
+    "album": "משינה",
+    "year": 1985,
+    "image": "images/processed/mashina-mashina.png",
+    "deezerId": "236136732"
+  },
+  {
+    "id": "hadag-nahash-lazuz",
+    "artist": "הדג נחש",
+    "album": "לזוז",
+    "year": 2003,
+    "image": "images/processed/hadag-nahash-lazuz.png",
+    "deezerId": "6482322"
+  },
+  {
+    "id": "hadag-nahash-homer-mekomi",
+    "artist": "הדג נחש",
+    "album": "חומר מקומי",
+    "year": 2004,
+    "image": "images/processed/hadag-nahash-homer-mekomi.png",
+    "deezerId": "6482572"
+  },
+  {
+    "id": "aviv-geffen-achshav-meunan",
+    "artist": "אביב גפן",
+    "album": "עכשיו מעונן",
+    "year": 1993,
+    "image": "images/processed/aviv-geffen-achshav-meunan.png",
+    "deezerId": "85088002"
+  },
+  {
+    "id": "chava-alberstein-london",
+    "artist": "חוה אלברשטיין",
+    "album": "לונדון",
+    "year": 1989,
+    "image": "images/processed/chava-alberstein-london.png",
+    "deezerId": "235838162"
+  },
+  {
+    "id": "berry-sakharof-negiot",
+    "artist": "ברי סחרוף",
+    "album": "נגיעות",
+    "year": 1998,
+    "image": "images/processed/berry-sakharof-negiot.png",
+    "deezerId": "13858460"
+  },
+  {
+    "id": "berry-sakharof-simanim-shel-chulsha",
+    "artist": "ברי סחרוף",
+    "album": "סימנים של חולשה",
+    "year": 1994,
+    "image": "images/processed/berry-sakharof-simanim-shel-chulsha.png",
+    "deezerId": "14373646"
+  },
+  {
+    "id": "meir-ariel-yerukot",
+    "artist": "מאיר אריאל",
+    "album": "ירוקות",
+    "year": 1988,
+    "image": "images/processed/meir-ariel-yerukot.png",
+    "deezerId": "236172302"
+  },
+  {
+    "id": "meir-ariel-rishumey-pecham",
+    "artist": "מאיר אריאל",
+    "album": "רישומי פחם",
+    "year": 1996,
+    "image": "images/processed/meir-ariel-rishumey-pecham.png",
+    "deezerId": "6440175"
+  },
+  {
+    "id": "arik-einstein-yasmin",
+    "artist": "אריק איינשטיין",
+    "album": "יסמין",
+    "year": 1972,
+    "image": "images/processed/arik-einstein-yasmin.png",
+    "deezerId": "11957374"
+  },
+  {
+    "id": "arik-einstein-eretz-yisrael",
+    "artist": "אריק איינשטיין",
+    "album": "ארץ ישראל הישנה והטובה",
+    "year": 1973,
+    "image": "images/processed/arik-einstein-eretz-yisrael.png",
+    "deezerId": "11957350"
+  },
+  {
+    "id": "monica-sex-ptzaim",
+    "artist": "מוניקה סקס",
+    "album": "פצעים ונשיקות",
+    "year": 1995,
+    "image": "images/processed/monica-sex-ptzaim.png",
+    "deezerId": "85082302"
+  },
+  {
+    "id": "hayehudim-metziut-nifredet",
+    "artist": "היהודים",
+    "album": "מציאות נפרדת",
+    "year": 1995,
+    "image": "images/processed/hayehudim-metziut-nifredet.png",
+    "deezerId": "85082942"
+  },
+  {
+    "id": "idan-raichel-mimaamakim",
+    "artist": "עידן רייכל",
+    "album": "ממעמקים",
+    "year": 2005,
+    "image": "images/processed/idan-raichel-mimaamakim.png",
+    "deezerId": "51275892"
+  },
+  {
+    "id": "idan-raichel-project",
+    "artist": "עידן רייכל",
+    "album": "הפרויקט של עידן רייכל",
+    "year": 2002,
+    "image": "images/processed/idan-raichel-project.png",
+    "deezerId": "51275882"
+  },
+  {
+    "id": "yehudit-ravitz-achshav-meunan",
+    "artist": "יהודית רביץ",
+    "album": "געגוע",
+    "year": 1991,
+    "image": "images/processed/yehudit-ravitz-achshav-meunan.png",
+    "deezerId": "13514973"
+  },
+  {
+    "id": "etnix-mitgageaa",
+    "artist": "אתניקס",
+    "album": "אתניקס",
+    "year": 1992,
+    "image": "images/processed/etnix-mitgageaa.png",
+    "deezerId": "13502751"
+  },
+  {
+    "id": "tea-packs-neshikot",
+    "artist": "טיפקס",
+    "album": "החיים שלך בלאפה",
+    "year": 1998,
+    "image": "images/processed/tea-packs-neshikot.png",
+    "deezerId": "6434984"
+  },
+  {
+    "id": "balkan-beat-box-nu-med",
+    "artist": "בלקן ביט בוקס",
+    "album": "Nu Med",
+    "year": 2007,
+    "image": "images/processed/balkan-beat-box-nu-med.png",
+    "deezerId": "109940242"
+  },
+  {
+    "id": "omer-adam-malach",
+    "artist": "עומר אדם",
+    "album": "לא לבד",
+    "year": 2015,
+    "image": "images/processed/omer-adam-malach.png",
+    "deezerId": "486917445"
+  },
+  {
+    "id": "eyal-golan-derech",
+    "artist": "אייל גולן",
+    "album": "דרך לחיים",
+    "year": 2017,
+    "image": "images/processed/eyal-golan-derech.png",
+    "deezerId": "74276392"
+  },
+  {
+    "id": "gidi-gov-ata-veani",
+    "artist": "גידי גוב",
+    "album": "אין עוד יום",
+    "year": 2000,
+    "image": "images/processed/gidi-gov-ata-veani.png",
+    "deezerId": "234484592"
+  },
+  {
+    "id": "subliminal-haor-vehatzel",
+    "artist": "סאבלימינל",
+    "album": "האור והצל",
+    "year": 2002,
+    "image": "images/processed/subliminal-haor-vehatzel.png",
+    "deezerId": "13530899"
+  },
+  {
+    "id": "kaveret-tzafuf-baozen",
+    "artist": "כוורת",
+    "album": "צפוף באוזן",
+    "year": 1975,
+    "image": "images/processed/kaveret-tzafuf-baozen.png",
+    "deezerId": "108139502"
+  },
+  {
+    "id": "tamuz-sof-onat-hatapuzim",
+    "artist": "תמוז",
+    "album": "סוף עונת התפוזים",
+    "year": 1976,
+    "image": "images/processed/tamuz-sof-onat-hatapuzim.png",
+    "deezerId": "85144332"
+  },
+  {
+    "id": "kaveret-poogy-bapita",
+    "artist": "כוורת",
+    "album": "פוגי בפיתה",
+    "year": 1974,
+    "image": "images/processed/kaveret-poogy-bapita.png",
+    "deezerId": "108373562"
+  },
+  {
+    "id": "arik-einstein-plastelina",
+    "artist": "אריק איינשטיין",
+    "album": "פלסטלינה",
+    "year": 1979,
+    "image": "images/processed/arik-einstein-plastelina.png",
+    "deezerId": "11957498"
+  },
+  {
+    "id": "gazoz-gazoz",
+    "artist": "גזוז",
+    "album": "גזוז",
+    "year": 1977,
+    "image": "images/processed/gazoz-gazoz.png",
+    "deezerId": "109290232"
+  },
+  {
+    "id": "shalom-hanoch-chatuna-levana",
+    "artist": "שלום חנוך",
+    "album": "חתונה לבנה",
+    "year": 1976,
+    "image": "images/processed/shalom-hanoch-chatuna-levana.png",
+    "deezerId": "236141672"
+  },
+  {
+    "id": "arik-einstein-sa-leat",
+    "artist": "אריק איינשטיין",
+    "album": "סע לאט",
+    "year": 1970,
+    "image": "images/processed/arik-einstein-sa-leat.png",
+    "deezerId": "11957376"
+  },
+  {
+    "id": "yehuda-poliker-eynaim-sheli",
+    "artist": "יהודה פוליקר",
+    "album": "עיניים שלי",
+    "year": 1985,
+    "image": "images/processed/yehuda-poliker-eynaim-sheli.png",
+    "deezerId": "235839652"
+  },
+  {
+    "id": "yehuda-poliker-efer-veavak",
+    "artist": "יהודה פוליקר",
+    "album": "אפר ואבק",
+    "year": 1988,
+    "image": "images/processed/yehuda-poliker-efer-veavak.png",
+    "deezerId": "315821557"
+  },
+  {
+    "id": "haim-moshe-ahavat-chayay",
+    "artist": "חיים משה",
+    "album": "אהבת חיי",
+    "year": 1986,
+    "image": "images/processed/haim-moshe-ahavat-chayay.png",
+    "deezerId": "148380532"
+  },
+  {
+    "id": "rami-fortis-plonter",
+    "artist": "רמי פורטיס",
+    "album": "פלונטר",
+    "year": 1992,
+    "image": "images/processed/rami-fortis-plonter.png",
+    "deezerId": "236136752"
+  },
+  {
+    "id": "miri-mesika-self",
+    "artist": "מירי מסיקה",
+    "album": "מירי מסיקה",
+    "year": 2005,
+    "image": "images/processed/miri-mesika-self.png",
+    "deezerId": "6547004"
+  },
+  {
+    "id": "asaf-avidan-different-pulses",
+    "artist": "אסף אבידן",
+    "album": "Different Pulses",
+    "year": 2012,
+    "image": "images/processed/asaf-avidan-different-pulses.png",
+    "deezerId": "661768781"
+  },
+  {
+    "id": "awa-habib-galbi",
+    "artist": "A-WA",
+    "album": "Habib Galbi",
+    "year": 2016,
+    "image": "images/processed/awa-habib-galbi.png",
+    "deezerId": "10908110"
+  },
+  {
+    "id": "noga-erez-off-the-radar",
+    "artist": "נגה ארז",
+    "album": "Off the Radar",
+    "year": 2017,
+    "image": "images/processed/noga-erez-off-the-radar.png",
+    "deezerId": "523117052"
+  },
+  {
+    "id": "geva-alon-days-of-hunger",
+    "artist": "גבע אלון",
+    "album": "Days of Hunger",
+    "year": 2010,
+    "image": "images/processed/geva-alon-days-of-hunger.png",
+    "deezerId": "875916"
+  },
+  {
+    "id": "noga-erez-kids",
+    "artist": "נגה ארז",
+    "album": "KIDS",
+    "year": 2021,
+    "image": "images/processed/noga-erez-kids.png",
+    "deezerId": "523080612"
+  },
+  {
+    "id": "ofra-haza-yemenite-songs",
+    "artist": "עפרה חזה",
+    "album": "Yemenite Songs",
+    "year": 1985,
+    "image": "images/processed/ofra-haza-yemenite-songs.png",
+    "deezerId": "108164072"
+  },
+  {
+    "id": "minimal-compact-deadly-weapons",
+    "artist": "Minimal Compact",
+    "album": "Deadly Weapons",
+    "year": 1984,
+    "image": "images/processed/minimal-compact-deadly-weapons.png",
+    "deezerId": "1142620"
+  },
+  {
+    "id": "evyatar-banai-self",
+    "artist": "אביתר בנאי",
+    "album": "אביתר בנאי",
+    "year": 1997,
+    "image": "images/processed/evyatar-banai-self.png",
+    "deezerId": "92640262"
+  },
+  {
+    "id": "lola-marsh-remember-roses",
+    "artist": "Lola Marsh",
+    "album": "Remember Roses",
+    "year": 2017,
+    "image": "images/processed/lola-marsh-remember-roses.png",
+    "deezerId": "350419817"
+  },
+  {
+    "id": "eden-ben-zaken-malkat",
+    "artist": "עדן בן זקן",
+    "album": "מלכת השושנים",
+    "year": 2016,
+    "image": "images/processed/eden-ben-zaken-malkat.png",
+    "deezerId": "84994822"
+  },
+  {
+    "id": "meir-ariel-shirey-chag",
+    "artist": "מאיר אריאל",
+    "album": "שירי חג ומועד ונופל",
+    "year": 1978,
+    "image": "images/processed/meir-ariel-shirey-chag.png",
+    "deezerId": "236133222"
+  },
+  {
+    "id": "matti-caspi-self",
+    "artist": "מתי כספי",
+    "album": "מתי כספי",
+    "year": 1974,
+    "image": "images/processed/matti-caspi-self.png",
+    "deezerId": "236136842"
+  },
+  {
+    "id": "danny-litani-self",
+    "artist": "דני ליטני",
+    "album": "דני ליטני",
+    "year": 1975,
+    "image": "images/processed/danny-litani-self.png",
+    "deezerId": null
+  },
+  {
+    "id": "corinne-allal-antarctica",
+    "artist": "קורין אלאל",
+    "album": "אנטארקטיקה",
+    "year": 1985,
+    "image": "images/processed/corinne-allal-antarctica.png",
+    "deezerId": "235836792"
+  },
+  {
+    "id": "mercedes-band-self",
+    "artist": "מרסדס בנד",
+    "album": "מרסדס בנד",
+    "year": 2014,
+    "image": "images/processed/mercedes-band-self.png",
+    "deezerId": "6548244"
+  },
+  {
+    "id": "bbb-shout-it-out",
+    "artist": "בלקן ביט בוקס",
+    "album": "Shout It Out",
+    "year": 2016,
+    "image": "images/processed/bbb-shout-it-out.png",
+    "deezerId": "84992162"
+  },
+  {
+    "id": "awa-bayti-fi-rasi",
+    "artist": "A-WA",
+    "album": "Bayti Fi Rasi",
+    "year": 2019,
+    "image": "images/processed/awa-bayti-fi-rasi.png",
+    "deezerId": "888987082"
+  },
+  {
+    "id": "dudu-tassa-jarak-qaribak",
+    "artist": "דודו טסה וג'וני גרינווד",
+    "album": "Jarak Qaribak",
+    "year": 2023,
+    "image": "images/processed/dudu-tassa-jarak-qaribak.png",
+    "deezerId": null
+  },
+  {
+    "id": "noga-erez-the-vandalist",
+    "artist": "נגה ארז",
+    "album": "The Vandalist",
+    "year": 2024,
+    "image": "images/processed/noga-erez-the-vandalist.png",
+    "deezerId": "633492081"
+  },
+  {
+    "id": "jane-bordeaux-second",
+    "artist": "Jane Bordeaux",
+    "album": "Jane Bordeaux",
+    "year": 2018,
+    "image": "images/processed/jane-bordeaux-second.png",
+    "deezerId": "13410915"
+  },
+  {
+    "id": "arik-einstein-shablul",
+    "artist": "אריק איינשטיין",
+    "album": "שבלול",
+    "year": 1970,
+    "image": "images/processed/arik-einstein-shablul.png",
+    "deezerId": "11957438"
+  },
+  {
+    "id": "high-windows-self",
+    "artist": "החלונות הגבוהים",
+    "album": "החלונות הגבוהים",
+    "year": 1967,
+    "image": "images/processed/high-windows-self.png",
+    "deezerId": null
+  },
+  {
+    "id": "acharit-hayamim-self",
+    "artist": "אחרית הימים",
+    "album": "אחרית הימים",
+    "year": 1972,
+    "image": "images/processed/acharit-hayamim-self.png",
+    "deezerId": null
+  },
+  {
+    "id": "keves-16",
+    "artist": "הכבש השישה עשר",
+    "album": "הכבש השישה עשר",
+    "year": 1979,
+    "image": "images/processed/keves-16.png",
+    "deezerId": null
+  },
+  {
+    "id": "shlomo-artzi-drachim",
+    "artist": "שלמה ארצי",
+    "album": "דרכים",
+    "year": 1979,
+    "image": "images/processed/shlomo-artzi-drachim.png",
+    "deezerId": "85139742"
+  },
+  {
+    "id": "zohar-argov-nachon",
+    "artist": "זהר ארגוב",
+    "album": "נכון להיום",
+    "year": 1982,
+    "image": "images/processed/zohar-argov-nachon.png",
+    "deezerId": "7802879"
+  },
+  {
+    "id": "rockfour-haish",
+    "artist": "רוקפור",
+    "album": "האיש שראה הכל",
+    "year": 1995,
+    "image": "images/processed/rockfour-haish.png",
+    "deezerId": "85082152"
+  },
+  {
+    "id": "fortis-sipurim",
+    "artist": "רמי פורטיס",
+    "album": "סיפורים מהקופסא",
+    "year": 1988,
+    "image": "images/processed/fortis-sipurim.png",
+    "deezerId": "45745272"
+  },
+  {
+    "id": "asaf-amdursky-second",
+    "artist": "אסף אמדורסקי",
+    "album": "אסף אמדורסקי",
+    "year": 1996,
+    "image": "images/processed/asaf-amdursky-second.png",
+    "deezerId": "673118401"
+  },
+  {
+    "id": "shlomo-artzi-chom",
+    "artist": "שלמה ארצי",
+    "album": "חום יולי אוגוסט",
+    "year": 1988,
+    "image": "images/processed/shlomo-artzi-chom.png",
+    "deezerId": "85108822"
+  },
+  {
+    "id": "ahava-uzeri-haychan",
+    "artist": "אהובה עוזרי",
+    "album": "היכן החייל",
+    "year": 1975,
+    "image": "images/processed/ahava-uzeri-haychan.png",
+    "deezerId": "10316476"
+  },
+  {
+    "id": "nashamot-hatehorot-self",
+    "artist": "הנשמות הטהורות",
+    "album": "הנשמות הטהורות",
+    "year": 1974,
+    "image": "images/processed/nashamot-hatehorot-self.png",
+    "deezerId": "85148872"
+  },
+  {
+    "id": "rikki-gal-self",
+    "artist": "ריקי גל",
+    "album": "ריקי גל",
+    "year": 1987,
+    "image": "images/processed/rikki-gal-self.png",
+    "deezerId": "237195392"
+  },
+  {
+    "id": "gidi-gov-derech-eretz",
+    "artist": "גידי גוב",
+    "album": "דרך ארץ",
+    "year": 1987,
+    "image": "images/processed/gidi-gov-derech-eretz.png",
+    "deezerId": "102254182"
+  },
+  {
+    "id": "witches-ad-haoneg",
+    "artist": "המכשפות",
+    "album": "עד העונג הבא",
+    "year": 1994,
+    "image": "images/processed/witches-ad-haoneg.png",
+    "deezerId": "236132542"
+  },
+  {
+    "id": "shlomi-shabat-biglall",
+    "artist": "שלומי שבת",
+    "album": "בגלל הרוח",
+    "year": 1989,
+    "image": "images/processed/shlomi-shabat-biglall.png",
+    "deezerId": "7802678"
+  },
+  {
+    "id": "ethi-ankri-roa",
+    "artist": "אתי אנקרי",
+    "album": "רואה לך בעיניים",
+    "year": 1990,
+    "image": "images/processed/ethi-ankri-roa.png",
+    "deezerId": "235839562"
+  },
+  {
+    "id": "noar-shulayim-tzayri",
+    "artist": "נוער שוליים",
+    "album": "ציירי לך שפם",
+    "year": 1990,
+    "image": "images/processed/noar-shulayim-tzayri.png",
+    "deezerId": "85099152"
+  },
+  {
+    "id": "shuly-rand-nekuda",
+    "artist": "שולי רנד",
+    "album": "נקודה טובה",
+    "year": 2008,
+    "image": "images/processed/shuly-rand-nekuda.png",
+    "deezerId": "15290687"
+  },
+  {
+    "id": "tuna-tunapark",
+    "artist": "טונה",
+    "album": "טונהפארק",
+    "year": 2017,
+    "image": "images/processed/tuna-tunapark.png",
+    "deezerId": "47830122"
+  },
+  {
+    "id": "algiers-kadima",
+    "artist": "אלג׳יר",
+    "album": "מנועים קדימה",
+    "year": 2004,
+    "image": "images/processed/algiers-kadima.png",
+    "deezerId": "97117752"
+  },
+  {
+    "id": "shabak-canaan",
+    "artist": "שב״ק ס׳",
+    "album": "כנען 2000",
+    "year": 2000,
+    "image": "images/processed/shabak-canaan.png",
+    "deezerId": "235842492"
+  },
+  {
+    "id": "mashina-miflatzot",
+    "artist": "משינה",
+    "album": "מפלצות התהילה",
+    "year": 1992,
+    "image": "images/processed/mashina-miflatzot.png",
+    "deezerId": "236139402"
+  },
+  {
+    "id": "mofa-casper-self",
+    "artist": "מופע הארנבות של ד\"ר קספר",
+    "album": "מופע הארנבות של ד\"ר קספר",
+    "year": 1993,
+    "image": "images/processed/mofa-casper-self.png",
+    "deezerId": "85087772"
+  },
+  {
+    "id": "eifo-hayeled-zman-sukar",
+    "artist": "איפה הילד",
+    "album": "זמן סוכר",
+    "year": 1993,
+    "image": "images/processed/eifo-hayeled-zman-sukar.png",
+    "deezerId": "6440170"
+  },
+  {
+    "id": "zakaney-tzfat-self",
+    "artist": "זקני צפת",
+    "album": "זקני צפת",
+    "year": 1992,
+    "image": "images/processed/zakaney-tzfat-self.png",
+    "deezerId": "135071402"
+  },
+  {
+    "id": "knesiyat-dvarim",
+    "artist": "כנסיית השכל",
+    "album": "דברים בלחש",
+    "year": 1993,
+    "image": "images/processed/knesiyat-dvarim.png",
+    "deezerId": "15230021"
+  },
+  {
+    "id": "avigfen-ze-rak",
+    "artist": "אביב גפן",
+    "album": "זה רק אור הירח",
+    "year": 1992,
+    "image": "images/processed/avigfen-ze-rak.png",
+    "deezerId": "237584762"
+  },
+  {
+    "id": "tango-emuna",
+    "artist": "טנגו",
+    "album": "אמונה שלמה",
+    "year": 1987,
+    "image": "images/processed/tango-emuna.png",
+    "deezerId": "85114562"
+  },
+  {
+    "id": "margalit-homot",
+    "artist": "מרגלית צנעני",
+    "album": "חומות חימר",
+    "year": 1988,
+    "image": "images/processed/margalit-homot.png",
+    "deezerId": "7866421"
+  },
+  {
+    "id": "adam-sod",
+    "artist": "אדם",
+    "album": "סוד",
+    "year": 1987,
+    "image": "images/processed/adam-sod.png",
+    "deezerId": "109256002"
+  },
+  {
+    "id": "yudit-baa",
+    "artist": "יהודית רביץ",
+    "album": "באה מאהבה",
+    "year": 1987,
+    "image": "images/processed/yudit-baa.png",
+    "deezerId": "235836972"
+  },
+  {
+    "id": "shlomo-artzi-gever",
+    "artist": "שלמה ארצי",
+    "album": "גבר הולך לאיבוד",
+    "year": 1978,
+    "image": "images/processed/shlomo-artzi-gever.png",
+    "deezerId": "115169662"
+  },
+  {
+    "id": "fortisakharof-1900",
+    "artist": "פורטיסחרוף",
+    "album": "1900?",
+    "year": 1990,
+    "image": "images/processed/fortisakharof-1900.png",
+    "deezerId": "45745842"
+  },
+  {
+    "id": "yudit-derech-hameshi",
+    "artist": "יהודית רביץ",
+    "album": "דרך המשי",
+    "year": 1984,
+    "image": "images/processed/yudit-derech-hameshi.png",
+    "deezerId": "235838002"
+  },
+  {
+    "id": "amir-benyoun-rak-at",
+    "artist": "עמיר בניון",
+    "album": "רק את",
+    "year": 1999,
+    "image": "images/processed/amir-benyoun-rak-at.png",
+    "deezerId": "11736344"
+  },
+  {
+    "id": "meni-beger-beyti",
+    "artist": "מני בגר",
+    "album": "זה היה ביתי",
+    "year": 1987,
+    "image": "images/processed/meni-beger-beyti.png",
+    "deezerId": "235836722"
+  },
+  {
+    "id": "yael-levi-self",
+    "artist": "יעל לוי",
+    "album": "יעל לוי",
+    "year": 1982,
+    "image": "images/processed/yael-levi-self.png",
+    "deezerId": "109257572"
+  },
+  {
+    "id": "tzlil-mechuvan-self",
+    "artist": "צליל מכוון",
+    "album": "צליל מכוון",
+    "year": 1979,
+    "image": "images/processed/tzlil-mechuvan-self.png",
+    "deezerId": "237584402"
+  },
+  {
+    "id": "yossi-banai-partzuf",
+    "artist": "יוסי בנאי",
+    "album": "פרצוף של צועני",
+    "year": 1972,
+    "image": "images/processed/yossi-banai-partzuf.png",
+    "deezerId": "85150182"
+  },
+  {
+    "id": "chava-alberstein-lo-yehi",
+    "artist": "חוה אלברשטיין",
+    "album": "לו יהי",
+    "year": 1973,
+    "image": "images/processed/chava-alberstein-lo-yehi.png",
+    "deezerId": "77965142"
+  },
+  {
+    "id": "yoni-rechter-hitkavnut",
+    "artist": "יוני רכטר",
+    "album": "התכוונות",
+    "year": 1979,
+    "image": "images/processed/yoni-rechter-hitkavnut.png",
+    "deezerId": "85139782"
+  },
+  {
+    "id": "corinne-allal-self",
+    "artist": "קורין אלאל",
+    "album": "קורין אלאל",
+    "year": 1984,
+    "image": "images/processed/corinne-allal-self.png",
+    "deezerId": "235840962"
+  },
+  {
+    "id": "shlomi-shaben-ir",
+    "artist": "שלומי שבן",
+    "album": "עיר",
+    "year": 2004,
+    "image": "images/processed/shlomi-shaben-ir.png",
+    "deezerId": "237549132"
+  },
+  {
+    "id": "yehoram-gaon-self",
+    "artist": "יהורם גאון",
+    "album": "יהורם גאון",
+    "year": 1977,
+    "image": "images/processed/yehoram-gaon-self.png",
+    "deezerId": "163465112"
+  },
+  {
+    "id": "norit-galron-self",
+    "artist": "נורית גלרון",
+    "album": "נורית גלרון",
+    "year": 1978,
+    "image": "images/processed/norit-galron-self.png",
+    "deezerId": "14235034"
+  },
+  {
+    "id": "sarit-hadad-self",
+    "artist": "שרית חדד",
+    "album": "שרית חדד",
+    "year": 1996,
+    "image": "images/processed/sarit-hadad-self.png",
+    "deezerId": "74266572"
+  },
+  {
+    "id": "eyal-golan-blaadaych",
+    "artist": "אייל גולן",
+    "album": "בלעדייך",
+    "year": 1997,
+    "image": "images/processed/eyal-golan-blaadaych.png",
+    "deezerId": "237584442"
+  },
+  {
+    "id": "ishay-ribo-pachad",
+    "artist": "ישי ריבו",
+    "album": "פחד גבהים",
+    "year": 2016,
+    "image": "images/processed/ishay-ribo-pachad.png",
+    "deezerId": "12528234"
+  },
+  {
+    "id": "dudu-aharon-milim",
+    "artist": "דודו אהרון",
+    "album": "מילים פשוטות",
+    "year": 2010,
+    "image": "images/processed/dudu-aharon-milim.png",
+    "deezerId": "88183432"
+  },
+  {
+    "id": "idan-amedi-self",
+    "artist": "עידן עמדי",
+    "album": "עידן עמדי",
+    "year": 2011,
+    "image": "images/processed/idan-amedi-self.png",
+    "deezerId": "85004962"
+  },
+  {
+    "id": "harel-skaat-self",
+    "artist": "הראל סקעת",
+    "album": "הראל סקעת",
+    "year": 2006,
+    "image": "images/processed/harel-skaat-self.png",
+    "deezerId": "85038692"
+  },
+  {
+    "id": "noam-kirel-rosh",
+    "artist": "נועה קירל",
+    "album": "ראש הממשלה",
+    "year": 2025,
+    "image": "images/processed/noam-kirel-rosh.png",
+    "deezerId": "785706331"
+  },
+  {
+    "id": "shalom-hanoch-debut",
+    "artist": "שלום חנוך",
+    "album": "שלום חנוך",
+    "year": 1971,
+    "image": "images/processed/shalom-hanoch-debut.png",
+    "deezerId": "97081192"
+  },
+  {
+    "id": "chava-tzemach-bar",
+    "artist": "חוה אלברשטיין",
+    "album": "כמו צמח בר",
+    "year": 1975,
+    "image": "images/processed/chava-tzemach-bar.png",
+    "deezerId": "235837012"
+  },
+  {
+    "id": "hachaverim-natasha-tzricha",
+    "artist": "החברים של נטאשה",
+    "album": "שינויים בהרגלי הצריחה",
+    "year": 1991,
+    "image": "images/processed/hachaverim-natasha-tzricha.png",
+    "deezerId": "122822722"
+  },
+  {
+    "id": "eran-tzur-iver",
+    "artist": "ערן צור",
+    "album": "עיוור בלב ים",
+    "year": 1995,
+    "image": "images/processed/eran-tzur-iver.png",
+    "deezerId": "85082512"
+  },
+  {
+    "id": "micha-shitrit-masmerim",
+    "artist": "מיכה שטרית",
+    "album": "מסמרים ונוצות",
+    "year": 1998,
+    "image": "images/processed/micha-shitrit-masmerim.png",
+    "deezerId": "59582842"
+  },
+  {
+    "id": "arik-lavi-shar",
+    "artist": "אריק לביא",
+    "album": "אריק לביא שר",
+    "year": 1962,
+    "image": "images/processed/arik-lavi-shar.png",
+    "deezerId": "109263802"
+  },
+  {
+    "id": "daniel-salomon-self",
+    "artist": "דניאל סלומון",
+    "album": "דניאל סלומון",
+    "year": 2009,
+    "image": "images/processed/daniel-salomon-self.png",
+    "deezerId": "7818729"
+  },
+  {
+    "id": "sarit-hadad-chagiga",
+    "artist": "שרית חדד",
+    "album": "חגיגה",
+    "year": 2004,
+    "image": "images/processed/sarit-hadad-chagiga.png",
+    "deezerId": "116181292"
+  },
+  {
+    "id": "yehudit-ravitz-velo",
+    "artist": "יהודית רביץ",
+    "album": "ומאוד לא פשוט לחכות",
+    "year": 1993,
+    "image": "images/processed/yehudit-ravitz-velo.png",
+    "deezerId": "13514737"
+  },
+  {
+    "id": "gali-atari-emtza",
+    "artist": "גלי עטרי",
+    "album": "אמצע ספטמבר",
+    "year": 1986,
+    "image": "images/processed/gali-atari-emtza.png",
+    "deezerId": "235840952"
+  },
+  {
+    "id": "mashina-si-haregesh",
+    "artist": "משינה",
+    "album": "שיא הרגש",
+    "year": 1993,
+    "image": "images/processed/mashina-si-haregesh.png",
+    "deezerId": "108195062"
+  },
+  {
+    "id": "knesiyat-rutz-yeled",
+    "artist": "כנסיית השכל",
+    "album": "רוץ ילד",
+    "year": 2002,
+    "image": "images/processed/knesiyat-rutz-yeled.png",
+    "deezerId": "235840922"
+  },
+  {
+    "id": "meir-ariel-zarei-kayitz",
+    "artist": "מאיר אריאל",
+    "album": "זרעי קיץ",
+    "year": 1993,
+    "image": "images/processed/meir-ariel-zarei-kayitz.png",
+    "deezerId": "6440174"
+  },
+  {
+    "id": "meir-ariel-bernard",
+    "artist": "מאיר אריאל",
+    "album": "ברנרד ולואיז",
+    "year": 1997,
+    "image": "images/processed/meir-ariel-bernard.png",
+    "deezerId": "6440241"
+  },
+  {
+    "id": "meir-ariel-modeh-ani",
+    "artist": "מאיר אריאל",
+    "album": "מודה אני",
+    "year": 2000,
+    "image": "images/processed/meir-ariel-modeh-ani.png",
+    "deezerId": "6410434"
+  },
+  {
+    "id": "aviv-geffen-im-hazman",
+    "artist": "אביב גפן",
+    "album": "עם הזמן",
+    "year": 2006,
+    "image": "images/processed/aviv-geffen-im-hazman.png",
+    "deezerId": "13404707"
+  },
+  {
+    "id": "aviv-geffen-sdakim",
+    "artist": "אביב גפן",
+    "album": "סדקים",
+    "year": 2016,
+    "image": "images/processed/aviv-geffen-sdakim.png",
+    "deezerId": "13404871"
+  },
+  {
+    "id": "shalom-hanoch-hamikre",
+    "artist": "שלום חנוך",
+    "album": "המקרה והטעות",
+    "year": 1998,
+    "image": "images/processed/shalom-hanoch-hamikre.png",
+    "deezerId": "9871058"
+  },
+  {
+    "id": "yehuda-poliker-jacko",
+    "artist": "יהודה פוליקר",
+    "album": "ג'קו",
+    "year": 2012,
+    "image": "images/processed/yehuda-poliker-jacko.png",
+    "deezerId": "116184892"
+  },
+  {
+    "id": "shlomo-artzi-shfuyim",
+    "artist": "שלמה ארצי",
+    "album": "שפויים",
+    "year": 2007,
+    "image": "images/processed/shlomo-artzi-shfuyim.png",
+    "deezerId": "108232222"
+  },
+  {
+    "id": "hadag-nahash-zman",
+    "artist": "הדג נחש",
+    "album": "זמן להתעורר",
+    "year": 2013,
+    "image": "images/processed/hadag-nahash-zman.png",
+    "deezerId": "9798314"
+  },
+  {
+    "id": "berry-sakharof- even-gvirol",
+    "artist": "ברי סחרוף",
+    "album": "אבן גבירול - אדומי השפתות",
+    "year": 2009,
+    "image": "images/processed/berry-sakharof- even-gvirol.png",
+    "deezerId": "13605547"
+  },
+  {
+    "id": "david-broza-sodot",
+    "artist": "דיוויד ברוזה",
+    "album": "סודות גדולים",
+    "year": 1995,
+    "image": "images/processed/david-broza-sodot.png",
+    "deezerId": "172567632"
+  },
+  {
+    "id": "monica-sex-chayot",
+    "artist": "מוניקה סקס",
+    "album": "חיות מחמד",
+    "year": 1998,
+    "image": "images/processed/monica-sex-chayot.png",
+    "deezerId": "237590222"
+  },
+  {
+    "id": "tea-packs-radio",
+    "artist": "טיפקס",
+    "album": "רדיו / מוסיקה / עברית",
+    "year": 2006,
+    "image": "images/processed/tea-packs-radio.png",
+    "deezerId": "6699599"
+  },
+  {
+    "id": "ehud-banai-resisei",
+    "artist": "אהוד בנאי",
+    "album": "רסיסי לילה",
+    "year": 2011,
+    "image": "images/processed/ehud-banai-resisei.png",
+    "deezerId": "92641932"
+  }
+]

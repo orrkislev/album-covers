@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "quiz",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["scripts/serve.mjs", "8013"],
+      "port": 8013
+    },
+    {
+      "name": "admin",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["scripts/admin.mjs", "8014"],
+      "port": 8014
+    }
+  ]
+}

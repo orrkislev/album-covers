@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Album Admin</title>
+<style>
+  :root { --bg:#15171c; --card:#1e2128; --line:#2c303a; --txt:#e8eaed; --dim:#9aa0aa; --accent:#5b8cff; --ok:#3fbf6b; --bad:#e0524a; --warn:#d9a441; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.45 system-ui,Segoe UI,Arial,sans-serif; background:var(--bg); color:var(--txt); }
+  header { position:sticky; top:0; z-index:5; background:#12141a; border-bottom:1px solid var(--line); padding:10px 16px; display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  header h1 { font-size:15px; margin:0 0 0 8px; font-weight:600; }
+  .grow { flex:1; }
+  button { font:inherit; cursor:pointer; border:1px solid var(--line); background:var(--card); color:var(--txt); border-radius:7px; padding:6px 11px; }
+  button:hover { border-color:var(--accent); }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  button.sm { padding:4px 9px; font-size:12.5px; }
+  button:disabled { opacity:.5; cursor:default; }
+  .tabs { display:flex; gap:6px; padding:10px 16px 0; flex-wrap:wrap; }
+  .tab { background:none; border:none; color:var(--dim); padding:6px 10px; border-radius:7px; }
+  .tab.active { background:var(--card); color:var(--txt); }
+  .tab .n { color:var(--dim); font-size:12px; }
+  main { padding:14px 16px 60px; display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:14px; align-items:start; }
+  main.dense { grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px; }
+  .card.compact .single { aspect-ratio:1/1; background:#0d0f13; }
+  .card.compact .single img { width:100%; height:100%; object-fit:cover; display:block; }
+  .card.compact .meta { padding:6px 9px; }
+  .card.compact .meta .a { font-size:12.5px; }
+  .card.compact .meta .b { font-size:11px; }
+  .card.compact .actions { padding:0 9px 9px; }
+  .card { position:relative; background:var(--card); border:1px solid var(--line); border-radius:11px; overflow:hidden; display:flex; flex-direction:column; }
+  .busy-overlay { position:absolute; inset:0; background:#0d0f13dd; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px; z-index:4; }
+  .busy-overlay .ring { width:34px; height:34px; border:3px solid var(--line); border-top-color:var(--accent); border-radius:50%; animation:spin .8s linear infinite; }
+  .busy-overlay span { font-size:12.5px; color:var(--dim); }
+  @keyframes spin { to { transform:rotate(360deg); } }
+  .imgs { display:grid; grid-template-columns:1fr 1fr; gap:2px; background:#0d0f13; aspect-ratio:2/1; }
+  .imgs figure { margin:0; position:relative; background:#0d0f13; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+  .imgs img { width:100%; height:100%; object-fit:cover; display:block; }
+  .imgs figcaption { position:absolute; top:4px; inset-inline-start:4px; font-size:10px; background:#000a; padding:1px 5px; border-radius:4px; color:#cbd2dc; }
+  .ph { color:#555; font-size:12px; }
+  .meta { padding:9px 11px; }
+  .meta .a { font-weight:600; }
+  .meta .b { color:var(--dim); font-size:12.5px; }
+  .badges { display:flex; gap:5px; flex-wrap:wrap; margin-top:6px; }
+  .chip { font-size:11px; padding:1px 7px; border-radius:20px; border:1px solid var(--line); color:var(--dim); }
+  .chip.ok { color:var(--ok); border-color:#27512f; } .chip.bad { color:var(--bad); border-color:#5a2420; }
+  .chip.warn { color:var(--warn); border-color:#574214; } .chip.acc { color:var(--accent); border-color:#27406e; }
+  .actions { display:flex; gap:6px; flex-wrap:wrap; padding:0 11px 11px; }
+  .spacer { flex:1; }
+  /* overlays */
+  .overlay { position:fixed; inset:0; background:#0b0c10ee; display:flex; align-items:center; justify-content:center; z-index:20; }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:22px; width:min(420px,92vw); }
+  .panel h2 { margin:0 0 14px; font-size:16px; }
+  .panel label { display:block; font-size:12px; color:var(--dim); margin:10px 0 3px; }
+  .panel input { width:100%; padding:8px 10px; background:#14161c; border:1px solid var(--line); border-radius:7px; color:var(--txt); font:inherit; }
+  .panel .row { display:flex; gap:10px; margin-top:16px; }
+  .err { color:var(--bad); font-size:12.5px; min-height:16px; margin-top:8px; }
+  #toast { position:fixed; bottom:16px; inset-inline-start:50%; transform:translateX(50%); background:#000d; border:1px solid var(--line); padding:9px 16px; border-radius:9px; z-index:30; max-width:80vw; opacity:0; transition:opacity .2s; pointer-events:none; white-space:pre-wrap; }
+  #toast.show { opacity:1; }
+  .hidden { display:none !important; }
+</style>
+</head>
+<body>
+
+<div id="app">
+  <header>
+    <h1>🎵 Album Admin</h1>
+    <span class="b" id="summary" style="color:var(--dim)"></span>
+    <div class="grow"></div>
+    <button id="addBtn">+ Add album</button>
+    <button id="fetchBtn">⬇ Run fetch</button>
+    <button id="processAllBtn">✨ Process pending</button>
+    <button id="rebuildBtn">↻ Rebuild metadata</button>
+  </header>
+  <div class="tabs" id="tabs"></div>
+  <main id="grid"></main>
+</div>
+
+<div id="addModal" class="overlay hidden">
+  <div class="panel">
+    <h2>Add album</h2>
+    <label>id (kebab-case, unique)</label><input id="f_id">
+    <label>artist (artist_he)</label><input id="f_artist">
+    <label>album (album_he — must match Deezer/iTunes spelling)</label><input id="f_album">
+    <label>year</label><input id="f_year" type="number">
+    <label>search_term (optional)</label><input id="f_search">
+    <div class="err" id="addErr"></div>
+    <div class="row">
+      <button class="primary grow" id="addSave">Add</button>
+      <button class="grow" id="addCancel">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<script>
+const $ = (s) => document.querySelector(s);
+let DATA = [];
+let TAB = "all";
+
+const FILTERS = {
+  all:       { label:"All",            f:() => true },
+  needfetch: { label:"Needs cover",    f:(a) => !a.hasOriginal },
+  needproc:  { label:"Needs text-removal", f:(a) => a.hasOriginal && !a.hasProcessed },
+  pendingqc: { label:"Pending QC",     f:(a) => a.hasProcessed && a.qc === "pending" },
+  approved:  { label:"Approved",       f:(a) => a.qc === "approved" },
+  rejected:  { label:"Rejected",       f:(a) => a.qc === "rejected" },
+};
+
+async function api(path, opts={}) {
+  const res = await fetch(path, { method: opts.method || (opts.body ? "POST" : "GET"),
+    headers: opts.body ? { "Content-Type":"application/json" } : {},
+    body: opts.body ? JSON.stringify(opts.body) : undefined });
+  return res.json();
+}
+
+function toast(msg, ms=2600) { const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(t._t); t._t=setTimeout(()=>t.classList.remove("show"), ms); }
+
+function setBusy(id, on, label="processing…") {
+  const el = document.querySelector(`.card[data-id="${id}"]`);
+  if (!el) return;
+  let o = el.querySelector(".busy-overlay");
+  if (on) {
+    if (!o) { o = document.createElement("div"); o.className = "busy-overlay"; o.innerHTML = `<div class="ring"></div><span></span>`; el.appendChild(o); }
+    o.querySelector("span").textContent = label;
+  } else if (o) { o.remove(); }
+}
+
+async function load() {
+  const r = await api("/api/state");
+  DATA = r.albums;
+  renderTabs(); renderGrid();
+  const inGame = DATA.filter(a => a.hasProcessed && a.qc !== "rejected").length;
+  $("#summary").textContent = `${DATA.length} albums · ${DATA.filter(a=>a.verified).length} with covers · ${inGame} in game`;
+}
+
+function renderTabs() {
+  $("#tabs").innerHTML = Object.entries(FILTERS).map(([k,v]) => {
+    const n = DATA.filter(v.f).length;
+    return `<button class="tab ${k===TAB?'active':''}" data-tab="${k}">${v.label} <span class="n">${n}</span></button>`;
+  }).join("");
+  document.querySelectorAll(".tab").forEach(b => b.onclick = () => { TAB=b.dataset.tab; renderTabs(); renderGrid(); });
+}
+
+function card(a) {
+  const t = Date.now();
+
+  // Approved → compact: just the processed cover, smaller.
+  if (a.qc === "approved") {
+    return `<div class="card compact" data-id="${a.id}">
+      <figure class="single"><img loading="lazy" src="images/processed/${a.id}.png?t=${t}"></figure>
+      <div class="meta">
+        <div class="a">${a.artist_he || "—"}</div>
+        <div class="b">${a.album_he || "—"} · ${a.year || "?"}</div>
+      </div>
+      <div class="actions">
+        <button class="sm" data-act="reject">✕ reject</button>
+        <span class="spacer"></span>
+        <button class="sm" data-act="delete">🗑</button>
+      </div>
+    </div>`;
+  }
+
+  const orig = a.hasOriginal ? `<img loading="lazy" src="images/original/${a.id}.jpg?t=${t}">` : `<span class="ph">no cover</span>`;
+  const proc = a.hasProcessed ? `<img loading="lazy" src="images/processed/${a.id}.png?t=${t}">` : `<span class="ph">not processed</span>`;
+  const chips = [];
+  if (a.source && a.source.includes("apple")) chips.push(`<span class="chip acc">iTunes</span>`);
+  if (a.qc === "rejected") chips.push(`<span class="chip bad">rejected</span>`);
+
+  const act = [];
+  if (!a.hasOriginal) act.push(`<button class="sm" data-act="fetch">⬇ fetch</button>`);
+  if (a.hasOriginal) act.push(`<button class="sm" data-act="process">${a.hasProcessed?'↻ reprocess':'✨ process'}</button>`);
+  if (a.hasProcessed) {
+    act.push(`<button class="sm" data-act="approve">✓ approve</button>`);
+    act.push(`<button class="sm" data-act="reject">✕ reject</button>`);
+  }
+
+  return `<div class="card" data-id="${a.id}">
+    <div class="imgs">
+      <figure><figcaption>original</figcaption>${orig}</figure>
+      <figure><figcaption>processed</figcaption>${proc}</figure>
+    </div>
+    <div class="meta">
+      <div class="a">${a.artist_he || "—"}</div>
+      <div class="b">${a.album_he || "—"} · ${a.year || "?"}</div>
+      <div class="badges">${chips.join("")}</div>
+    </div>
+    <div class="actions">
+      ${act.join("")}
+      <span class="spacer"></span>
+      <button class="sm" data-act="delete" title="Remove from all lists">🗑</button>
+    </div>
+  </div>`;
+}
+
+function renderGrid() {
+  const rows = DATA.filter(FILTERS[TAB].f);
+  $("#grid").className = TAB === "approved" ? "dense" : "";
+  $("#grid").innerHTML = rows.map(card).join("") || `<p style="color:var(--dim)">Nothing here.</p>`;
+  document.querySelectorAll(".card").forEach(c => {
+    const id = c.dataset.id;
+    c.querySelectorAll("[data-act]").forEach(b => b.onclick = () => act(b.dataset.act, id, b));
+  });
+}
+
+async function act(action, id, btn) {
+  const a = DATA.find(x => x.id === id);
+  if (action === "delete") { if (!confirm(`Delete "${a.album_he}" from all lists?`)) return; }
+  if (action === "reject") { if (!confirm(`Reject "${a.album_he}"? This deletes the processed cover and removes it from the game.`)) return; }
+  btn.disabled = true; const old = btn.textContent; btn.textContent = "…";
+  try {
+    if (action === "fetch")   { const r = await api("/api/fetch", { body:{} }); toast(tail(r.out)); }
+    if (action === "process") { setBusy(id, true, "removing text…"); const r = await api("/api/process", { body:{ id } }); toast(tail(r.out)); }
+    if (action === "approve") { await api("/api/qc", { body:{ id, verdict:"approved" } }); }
+    if (action === "reject")  { await api("/api/qc", { body:{ id, verdict:"rejected" } }); }
+    if (action === "delete")  { await api("/api/delete", { body:{ id } }); }
+  } catch (e) { toast("Error: " + e.message); }
+  btn.textContent = old; btn.disabled = false;
+  await load();
+}
+
+const tail = (s="") => s.trim().split("\n").slice(-2).join("\n") || "done";
+
+// Header actions
+$("#fetchBtn").onclick = async (e) => { e.target.disabled=true; e.target.textContent="fetching…"; const r=await api("/api/fetch",{body:{}}); toast(tail(r.out)); e.target.disabled=false; e.target.textContent="⬇ Run fetch"; load(); };
+$("#rebuildBtn").onclick = async () => { const r=await api("/api/rebuild",{body:{}}); toast(`metadata rebuilt — ${r.inGame} in game`); load(); };
+$("#processAllBtn").onclick = async (e) => {
+  const pending = DATA.filter(a => a.hasOriginal && !a.hasProcessed);
+  if (!pending.length) return toast("Nothing needs processing.");
+  if (!confirm(`Run Gemini text-removal on ${pending.length} cover(s)? This calls the API once each.`)) return;
+  e.target.disabled = true;
+  for (let i=0; i<pending.length; i++) {
+    e.target.textContent = `✨ ${i+1}/${pending.length}…`;
+    setBusy(pending[i].id, true, `removing text… (${i+1}/${pending.length})`);
+    await api("/api/process", { body:{ id: pending[i].id } }).catch(()=>{});
+    await load();   // pops the freshly-processed image in, removes its spinner
+  }
+  e.target.disabled = false; e.target.textContent = "✨ Process pending";
+  toast("Done. Review them under Pending QC.");
+};
+// Add modal
+$("#addBtn").onclick = () => { $("#addModal").classList.remove("hidden"); $("#addErr").textContent=""; };
+$("#addCancel").onclick = () => $("#addModal").classList.add("hidden");
+$("#addSave").onclick = async () => {
+  const a = { id:$("#f_id").value.trim(), artist_he:$("#f_artist").value.trim(), album_he:$("#f_album").value.trim(), year:$("#f_year").value, search_term:$("#f_search").value.trim() };
+  const r = await api("/api/add", { body:a });
+  if (r.error) { $("#addErr").textContent = r.error; return; }
+  ["f_id","f_artist","f_album","f_year","f_search"].forEach(i => $("#"+i).value="");
+  $("#addModal").classList.add("hidden");
+  toast("Added. Hit “Run fetch” to download its cover."); load();
+};
+
+load();
+</script>
+</body>
+</html>
