@@ -246,11 +246,11 @@ body {
    focusable (no display:none / visibility:hidden) and 16px to avoid iOS zoom. */
 .ghost-input {
   position: fixed;
-  bottom: 0;
+  bottom: 8px;
   left: 50%;
   transform: translateX(-50%);
-  width: 1px;
-  height: 1px;
+  width: 2px;
+  height: 2px;
   padding: 0;
   margin: 0;
   border: 0;
@@ -259,5 +259,6 @@ body {
   background: transparent;
   color: transparent;
   caret-color: transparent;
-  z-index: -1;
+  pointer-events: none;
+  z-index: 1;
 }

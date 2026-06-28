@@ -151,6 +151,8 @@ function makeField({ key, label, icon, answer, initial, onChange }) {
 
   if (f.solved) hintBtn.disabled = true;
   hintBtn.addEventListener("click", (e) => { e.stopPropagation(); if (f.enabled) { setActive(f); f.hint(); } });
+  // Mobile browsers allow soft-keyboard focus more reliably on pointerdown than click.
+  wrap.addEventListener("pointerdown", () => { if (f.enabled) setActive(f); });
   wrap.addEventListener("click", () => { if (f.enabled) setActive(f); });
 
   return f;
